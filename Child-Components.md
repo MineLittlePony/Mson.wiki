@@ -26,7 +26,7 @@ A cube. Creates a single cube to render for a model. What else would you expect?
 | `from`         | number[3]       | [0, 0, 0]     | The starting point (lower XYZ) of the cube. |
 | `size`         | number[3]       | [0, 0, 0]     | The XYZ dimensions of the cube. |
 | `texture`      | texture         | {inherited}   | Defines the texture u, v, w, and h for this component. #see [Texturing under Mson](todo) for more details. |
-| `stretch`      | number[3]       | {inherited}   | The XYZ stretch factor. The box will be expanded along each axis as determined by this value. |
+| `stretch`      | number[3]       | {inherited}   | The XYZ stretch factor. The plane will be expanded along each axis as determined by this value. |
 | `mirror`       | boolean         | {inherited}   | Determines whether the X texture coordinates are mirrored for this box. Used in entities to reflect the left/right legs, for instance. |
 
 # Plane (`mson:plane`)
