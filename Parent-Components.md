@@ -41,7 +41,7 @@ A compound. Serves as the parent to other boxes and compounds. It supports rotat
 | `children`     | Component[*]    | []            | A list of other components (typically other `Compound`s to nest inside this component. |
 
 
-# Cuboid (`mson:planar`)
+# Planar (`mson:planar`)
 
 `Haschildren`, `Rotateable`, `Texturable`, `Nameable`
 
