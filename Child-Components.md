@@ -48,3 +48,24 @@ There is no equivalent to this in vanilla or blockbench, sorry.
 | `mirror`       | boolean[3]      | {inherited}   | Defines the XYZ mirroring of this component's textures. |
 | `stretch`      | number[3]       | {inherited}   | The XYZ stretch factor. The box will be expanded along each axis as determined by this value. |
 | `face`         | facing          | {required}    | The direction this plane is facing. Determines its orientation as well is which side of the face points "up". #See [Facing](toto) for more details. |
+
+
+# Cone (`mson:cone`)
+
+`Texturable`
+
+Extends: [`mson:box`](https://github.com/MineLittlePony/Mson/wiki/Child-Components#box-msonbox).
+
+A cone, or as close as we can get to one in vanilla. Creates a square-based pyramid (rombus).
+
+## Aliases (Modders)
+There is no equivalent to this in vanilla or blockbench, sorry.
+
+## Attributes
+
+Supports all the attributes from [`mson:box`](https://github.com/MineLittlePony/Mson/wiki/Child-Components#box-msonbox) plus the following:
+
+| Attribute Name | Attribute Type  | Default Value | Description |
+|----------------|-----------------|---------------|-------------|
+| `taper`        | number          | 0             | The degree to which the narrow end of this cone is tapered. Can become a point by making this value equal to half the width of the base, or a flat tip by making it less. 0 is just a cube. Results may vary depending on whether the base is actually square or not. |
+
