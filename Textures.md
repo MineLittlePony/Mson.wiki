@@ -26,7 +26,11 @@ Written as a json object, each attribute is named and can be defined in any orde
 Written as a json array, this form is more concise but the order cannot be changed. As is the case for any array attribute in Mson, you can define fewer elements and the remaining will be inherited/defaulted where necessary.
 
 `[ u, v, w, h ]`
+
 `[ u, v, w ]`
+
 `[ u, v ]`
+
 `[ u ]`
+
 `[ ]`
