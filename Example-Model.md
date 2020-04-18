@@ -96,6 +96,8 @@ Below is an example model (`kitchen_sink.json`) illustrating every option availa
                     "faces": [
                         {
                            "x": 0,
+                           "__comment": "Look at me! I'm a comment!",
+                           "__comment": "We have no effect on anything",
                            "y": 0,
                            "w": 1,
                            "h": 1,
