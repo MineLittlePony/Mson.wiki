@@ -1,4 +1,8 @@
 
+Child components are the bread and butter of the model. These are what form the actual cubes and boxes you see and typically can only be placed inside of a (parent)[https://github.com/MineLittlePony/Mson/wiki/Parent-Components] that can contain them.
+
+< [Back to Component Types](https://github.com/MineLittlePony/Mson/wiki/Component-Types)
+
 # Box (`mson:box`)
 
 `Texturable`
