@@ -1,4 +1,4 @@
-You may have noticed that some properties claiming they support "variables". Without getting too far into the complexities of it, variables are a way to declare, compute, and propagate values through the model's [inheritance tree](todo).
+You may have noticed that some properties claiming they support "variables". Without getting too far into the complexities of it, variables are a way to declare, compute, and propagate values through the model's [inheritance tree](https://github.com/MineLittlePony/Mson/wiki/Model-Inheritance).
 
 There are two ways to use variables: Either you're declaring them to be used in other parts of a model and by its descendants, or you're redeclaring and using variables declared in a parent for your own model.
 
@@ -6,7 +6,7 @@ There are two ways to use variables: Either you're declaring them to be used in 
 
 Variables can only be declared in a small number of places:
 1. In a [root model definition](https://github.com/MineLittlePony/Mson/wiki/Root-Model-Definition)
-2. In a slotted [model definition](todo)
+2. In a [slotted model definition](https://github.com/MineLittlePony/Mson/wiki/Advanced-Compontents#slot-msonslot)
 
 In both cases variables declared made visible from any property that supports variables in that file by using the variable reference syntax (below), and to any real or virtual file that uses this file as their parent.
 
