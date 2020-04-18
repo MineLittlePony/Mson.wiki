@@ -28,17 +28,17 @@ A compound. Serves as the parent to other boxes and compounds. It supports rotat
 
 ## Attributes
 
-| Attribute Name | Attribute Type  | Default Value | Description |
-|----------------|-----------------|---------------|-------------|
-| `center`       | number[3]       | [0, 0, 0]     | Defines the rotation point, the centre around which this component is rotated. |
-| `offset`       | number[3]       | [0, 0, 0]     | An offset applied to all children of this compound. |
-| `rotation`     | number_angle[3] | [0, 0, 0]     | Defines the rotation around the centre, in degrees. |
-| `mirror`       | boolean[3]      | [f, f, f]     | Defines the XYZ mirroring of this component's textures. |
-| `visible`      | boolean         | t             | Whether this component is visible or not. |
-| `texture`      | texture         | {inherited}   | Defines the texture u, v, w, and h for this component. #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
-| `name`         | text            | {none}        | If given, this component will be made available to the model code at runtime by this name. |
-| `cubes`        | Box[*]          | []            | A list of boxes or box-compatible components to display inside this compound.
-| `children`     | Component[*]    | []            | A list of other components (typically other `Compound`s to nest inside this component. |
+| Attribute Name | Attribute Type  | Default Value | Supports Variables | Description |
+|----------------|-----------------|---------------|--------------------|-------------|
+| `center`       | number[3]       | [0, 0, 0]     | Yes | Defines the rotation point, the centre around which this component is rotated. |
+| `offset`       | number[3]       | [0, 0, 0]     | Yes | An offset applied to all children of this compound. |
+| `rotation`     | number_angle[3] | [0, 0, 0]     | Yes | Defines the rotation around the centre, in degrees. |
+| `mirror`       | boolean[3]      | [f, f, f]     | No | Defines the XYZ mirroring of this component's textures. |
+| `visible`      | boolean         | t             | No | Whether this component is visible or not. |
+| `texture`      | texture         | {inherited}   | No | Defines the texture u, v, w, and h for this component. #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
+| `name`         | text            | {none}        | No | If given, this component will be made available to the model code at runtime by this name. |
+| `cubes`        | Box[*]          | []            | No | A list of boxes or box-compatible components to display inside this compound.
+| `children`     | Component[*]    | []            | No | A list of other components (typically other `Compound`s to nest inside this component. |
 
 
 # Planar (`mson:planar`)
@@ -59,10 +59,10 @@ There is no equivalent to this in vanilla or blockbench, sorry.
 
 Supports all the attributes from [`mson:compound`](https://github.com/MineLittlePony/Mson/wiki/Parent-Components#cuboid-msoncompound) plus the following:
 
-| Attribute Name | Attribute Type  | Default Value | Description |
-|----------------|-----------------|---------------|-------------|
-| `stretch`      | number[3]       | {inherited}   | The XYZ stretch factor. The elements inside this component will be expanded along each axis as determined by this value. |
-| `{face}`       | compactplane*     | []            | Attribute where `{face}` can be replaced by any of the supported directions. #See [Facing](https://github.com/MineLittlePony/Mson/wiki/Facing-&-Directions) for more details. When initialised, the planes in this attribute will all have the same facing, and will be stitched together into one face.
+| Attribute Name | Attribute Type  | Default Value | Supports Variables | Description |
+|----------------|-----------------|---------------|--------------------|-------------|
+| `stretch`      | number[3]       | {inherited}   | No | The XYZ stretch factor. The elements inside this component will be expanded along each axis as determined by this value. |
+| `{face}`       | compactplane*   | []            | No | Attribute where `{face}` can be replaced by any of the supported directions. #See [Facing](https://github.com/MineLittlePony/Mson/wiki/Facing-&-Directions) for more details. When initialised, the planes in this attribute will all have the same facing, and will be stitched together into one face.
 
 ### Compact Plane
 
