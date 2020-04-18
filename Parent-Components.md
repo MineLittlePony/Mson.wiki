@@ -48,7 +48,7 @@ A compound. Serves as the parent to other boxes and compounds. It supports rotat
 Default type for children: `mson:compound`.
 Default type for cubes: [`mson:box`](https://github.com/MineLittlePony/Mson/wiki/Child-Components#box-msonbox).
 
-Extends: (`mson:compound`](https://github.com/MineLittlePony/Mson/wiki/Parent-Components#cuboid-msoncompound).
+Extends: [`mson:compound`](https://github.com/MineLittlePony/Mson/wiki/Parent-Components#cuboid-msoncompound).
 
 A special case of the `mson:compound` intended for adding sets of related planes more. This component supports all of the same attributes, with one small additions: You can define a list of planes to include, and each plane facing the same direction will be stitched together in a way that stretching does not cause them to overlap.
 
