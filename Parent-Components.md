@@ -62,7 +62,7 @@ Supports all the attributes from [`mson:compound`](https://github.com/MineLittle
 | Attribute Name | Attribute Type  | Default Value | Description |
 |----------------|-----------------|---------------|-------------|
 | `stretch`      | number[3]       | {inherited}   | The XYZ stretch factor. The elements inside this component will be expanded along each axis as determined by this value. |
-| `{face}`       | compactplane*     | []            | Attribute where `{face}` can be replaced by any of the supported directions. #See [Facing](todo) for more details. When initialised, the planes in this attribute will all have the same facing, and will be stitched together into one face.
+| `{face}`       | compactplane*     | []            | Attribute where `{face}` can be replaced by any of the supported directions. #See [Facing](https://github.com/MineLittlePony/Mson/wiki/Facing-&-Directions) for more details. When initialised, the planes in this attribute will all have the same facing, and will be stitched together into one face.
 
 ### Compact Plane
 
