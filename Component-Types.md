@@ -5,7 +5,7 @@ Mson models are typically built out of individual components, starting with a co
 
 | Name | ID |
 |------|---------|
-| Cuboid | mson:compound |
+| Cuboid | [mson:compound](https://github.com/MineLittlePony/Mson/wiki/Parent-Components#cuboid-msoncompound) |
 | Box | [mson:box](https://github.com/MineLittlePony/Mson/wiki/Child-Components#box-msonbox) |
 | Plane | [mson:plane](https://github.com/MineLittlePony/Mson/wiki/Child-Components#plane-msonplane) |
 | Planar | mson:planar |
