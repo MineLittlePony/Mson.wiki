@@ -2,6 +2,8 @@ You may have noticed that some properties claiming they support "variables". Wit
 
 There are two ways to use variables: Either you're declaring them to be used in other parts of a model and by its descendants, or you're redeclaring and using variables declared in a parent for your own model.
 
+< [\back to Root Model Definition](https://github.com/MineLittlePony/Mson/wiki/Root-Model-Definition)
+
 # Declaring Variables
 
 Variables can only be declared in a small number of places:
