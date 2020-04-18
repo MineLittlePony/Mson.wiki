@@ -1,6 +1,6 @@
-Some components in Mson require a facing, or direction to deal with lighting. 
+You probably came here from a page talking about planes. You did, didn't you? 
 
-Here's a list of the different directions that are supported:
+Well here's a list of the different directions that are supported:
 
 | Facing |
 |--------|
