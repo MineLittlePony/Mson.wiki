@@ -57,7 +57,7 @@ There is no equivalent to this in vanilla or blockbench, sorry.
 
 ## Attributes
 
-Supports all the attributes from [`mson:compound`](https://github.com/MineLittlePony/Mson/wiki/Parent-Components#cuboid-msoncompound)
+Supports all the attributes from [`mson:compound`](https://github.com/MineLittlePony/Mson/wiki/Parent-Components#cuboid-msoncompound) plus the following:
 
 | Attribute Name | Attribute Type  | Default Value | Description |
 |----------------|-----------------|---------------|-------------|
