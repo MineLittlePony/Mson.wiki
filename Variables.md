@@ -5,7 +5,7 @@ There are two ways to use variables: Either you're declaring them to be used in 
 # Declaring Variables
 
 Variables can only be declared in a small number of places:
-1. In a root [model definition](todo)
+1. In a [root model definition](https://github.com/MineLittlePony/Mson/wiki/Root-Model-Definition)
 2. In a slotted [model definition](todo)
 
 In both cases variables declared made visible from any property that supports variables in that file by using the variable reference syntax (below), and to any real or virtual file that uses this file as their parent.
