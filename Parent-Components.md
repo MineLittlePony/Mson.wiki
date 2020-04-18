@@ -1,4 +1,8 @@
 
+Parent components are components capable of holding other components (children). They typically don't render anything on their own and are only there to serve as a grouping and way to transform/rotate/animate groups of model components that are otherwise static.
+
+< [Back to Component Types](https://github.com/MineLittlePony/Mson/wiki/Component-Types)
+
 # Cuboid (`mson:compound`)
 
 `Haschildren`, `Rotateable`, `Texturable`, `Nameable`
