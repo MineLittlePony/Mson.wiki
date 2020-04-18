@@ -104,10 +104,10 @@ Below is an example model (`kitchen_sink.json`) illustrating every option availa
                     ]
                  }
               ]
-           }
+           },
            "locals": {
                "example_value": 34
-            }
+           }
        }
     }
 }
