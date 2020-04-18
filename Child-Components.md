@@ -25,7 +25,7 @@ A cube. Creates a single cube to render for a model. What else would you expect?
 |----------------|-----------------|---------------|-------------|
 | `from`         | number[3]       | [0, 0, 0]     | The starting point (lower XYZ) of the cube. |
 | `size`         | number[3]       | [0, 0, 0]     | The XYZ dimensions of the cube. |
-| `texture`      | texture         | {inherited}   | Defines the texture u, v, w, and h for this component. #see [Texturing under Mson](todo) for more details. |
+| `texture`      | texture         | {inherited}   | Defines the texture u, v, w, and h for this component. #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
 | `stretch`      | number[3]       | {inherited}   | The XYZ stretch factor. The plane will be expanded along each axis as determined by this value. |
 | `mirror`       | boolean         | {inherited}   | Determines whether the X texture coordinates are mirrored for this box. Used in entities to reflect the left/right legs, for instance. |
 
@@ -44,7 +44,7 @@ There is no equivalent to this in vanilla or blockbench, sorry.
 |----------------|-----------------|---------------|-------------|
 | `position`     | number[3]       | [0, 0, 0]     | The starting point (lower XYZ) of the plane. similar to a cube's `from` parameter. I get it. It's inconsistent, okay? |
 | `size`         | number[2]       | [0, 0]        | The width and height of the plane. |
-| `texture`      | texture         | {inherited}   | Defines the texture u, v, w, and h for this component. #see [Texturing under Mson](todo) for more details. |
+| `texture`      | texture         | {inherited}   | Defines the texture u, v, w, and h for this component. #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
 | `mirror`       | boolean[3]      | {inherited}   | Defines the XYZ mirroring of this component's textures. |
 | `stretch`      | number[3]       | {inherited}   | The XYZ stretch factor. The box will be expanded along each axis as determined by this value. |
 | `face`         | facing          | {required}    | The direction this plane is facing. Determines its orientation as well is which side of the face points "up". #See [Facing](https://github.com/MineLittlePony/Mson/wiki/Facing-&-Directions) for more details. |
