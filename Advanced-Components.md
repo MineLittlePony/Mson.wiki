@@ -18,7 +18,7 @@ There is no equivalent to this in vanilla or blockbench, sorry.
 | `content`        | text|object     | {required}   | No | The content to use when generating this slot. Can either be a reference to another model file, similar to a model's parent, or the same format embedded directly within the slot. |
 | `name`           | text            | {required}   | No | The name of this component. |
 | `texture`      | texture         | [0, 0, 0, 0]   | No | Defines the texture u, v, w, and h for this component. #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
-| `locals`       | object          | {}            | An object defining all the variables declared by this file. #See [Variables](https://github.com/MineLittlePony/Mson/wiki/Variables) for more details. |
+| `locals`       | object          | {}            | No | An object defining all the variables declared by this file. #See [Variables](https://github.com/MineLittlePony/Mson/wiki/Variables) for more details. |
 
 ## A Note On Locals
 
