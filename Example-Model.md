@@ -28,7 +28,7 @@ Below is an example model (`kitchen_sink.json`) illustrating every option availa
            },
            {
                "type": "mson:cone",
-               "inset": 0.2,
+               "taper": 0.2,
                "from": [0, 0, 0],
                "size": [1.6, 2.4, 3.7],
                "texture": [0, 0, 0, 0],
