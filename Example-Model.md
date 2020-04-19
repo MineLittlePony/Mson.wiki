@@ -5,12 +5,12 @@ Below is an example model (`kitchen_sink.json`) illustrating every option availa
 ```
 {
     "parent": "mson:parent",
-    "texture": { "w": 0, "h": 0 }
+    "texture": { "w": 0, "h": 0 },
     "size": 0.5,
     "locals": {
        "one": 1,
        "two": ["#one", "+", "#one"],
-       "three": [["two", "+", "#two"], "-", "#one"]
+       "three": [["#two", "+", "#two"], "-", "#one"]
     },
     "component_one": {
        "name": "component_one",
@@ -48,7 +48,7 @@ Below is an example model (`kitchen_sink.json`) illustrating every option availa
        "children": [
            {
                "type": "mson:planar",
-               "texture": { "w": 0, "h": 0 }
+               "texture": { "w": 0, "h": 0 },
                "name": "component_two",
                "center": [0, 0, 0],
                "offset": [0, 0, 0],
