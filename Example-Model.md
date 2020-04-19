@@ -14,7 +14,7 @@ Below is an example model (`kitchen_sink.json`) illustrating every option availa
     },
     "component_one": {
        "name": "component_one",
-       "texture": { "w": 0, "h": 0 }
+       "texture": { "w": 0, "h": 0 },
        "center": ["#one", 0, 0],
        "offset": [0, "#one", 0],
        "rotate": [0, 90, 45],
@@ -96,8 +96,7 @@ Below is an example model (`kitchen_sink.json`) illustrating every option availa
                     "faces": [
                         {
                            "x": 0,
-                           "__comment": "Look at me! I'm a comment!",
-                           "__comment": "We have no effect on anything",
+                           "__comment": "Look at me! I'm a comment! We have no effect on anything",
                            "y": 0,
                            "w": 1,
                            "h": 1,
