@@ -62,11 +62,13 @@ Supports all the attributes from [`mson:compound`](https://github.com/MineLittle
 | Attribute Name | Attribute Type  | Default Value | Supports Variables | Description |
 |----------------|-----------------|---------------|--------------------|-------------|
 | `stretch`      | number[3]       | {inherited}   | No | The XYZ stretch factor. The elements inside this component will be expanded along each axis as determined by this value. |
-| `{face}`       | compactplane*   | []            | No | Attribute where `{face}` can be replaced by any of the supported directions. #See [Facing](https://github.com/MineLittlePony/Mson/wiki/Facing-&-Directions) for more details. When initialised, the planes in this attribute will all have the same facing, and will be stitched together into one face.
+| `{face}`       | compactplane*[]   | [[]]            | No | Attribute where `{face}` can be replaced by any of the supported directions. #See [Facing](https://github.com/MineLittlePony/Mson/wiki/Facing-&-Directions) for more details. When initialised, the planes in this attribute will all have the same facing, and will be stitched together into one face.
 
 ### Compact Plane
 
-Special case of a plane defined as an array of its components. Typically they are defined in one of two ways:
+Special case of a plane defined as an array of its components. Can be either one compact plane, or an array of multiples to be combined.
+
+Typically a compact plane are defined in one of two ways:
 `[ x, y, z, width, height ]` or `[ x, y, z, width, height, u, v ]`. `U` and `V` are optional, and when not defined will be inherited from the parent.
 
 
