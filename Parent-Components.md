@@ -32,7 +32,7 @@ A compound. Serves as the parent to other boxes and compounds. It supports rotat
 |----------------|-----------------|---------------|--------------------|-------------|
 | `center`       | number[3]       | [0, 0, 0]     | Yes | Defines the rotation point, the centre around which this component is rotated. |
 | `offset`       | number[3]       | [0, 0, 0]     | Yes | An offset applied to all children of this compound. |
-| `rotation`     | number_angle[3] | [0, 0, 0]     | Yes | Defines the rotation around the centre, in degrees. |
+| `rotate`     | number_angle[3] | [0, 0, 0]     | Yes | Defines the rotation around the centre, in degrees. |
 | `mirror`       | boolean[3]      | [f, f, f]     | No | Defines the XYZ mirroring of this component's textures. |
 | `visible`      | boolean         | t             | No | Whether this component is visible or not. |
 | `texture`      | texture         | {inherited}   | No | Defines the texture u, v, w, and h for this component. #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
