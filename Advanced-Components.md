@@ -63,6 +63,6 @@ A vertex is defined with the following forms:
 |----------------|-----------------|---------------|--------------------|-------------|
 | `x`            | number          | {required}    | No | #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
 | `y`            | number          | {required}    | No | #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
-| `w`     | vertex[]        | {required}    | No | #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
-| `h`        | face[]          | {required}    | No | #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
+| `w`     | number        | {required}    | No | #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
+| `h`        | number          | {required}    | No | #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
 | `vertices`     | number[]        | {required}    | No | List of vertex indices used for this face. Each vertex will be looked up from the `vertices` definition in the parent component. |
