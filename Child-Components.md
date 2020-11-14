@@ -44,7 +44,7 @@ There is no equivalent to this in vanilla or blockbench, sorry.
 |----------------|-----------------|---------------|--------------------|-------------|
 | `position`     | number[3]       | [0, 0, 0]     | Yes | The starting point (lower XYZ) of the plane. similar to a cube's `from` parameter. I get it. It's inconsistent, okay? |
 | `size`         | number[2]       | [0, 0]        | Yes | The width and height of the plane. |
-| `texture`      | texture         | {inherited}   | No | Defines the texture u, v, w, and h for this component. #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
+| `texture`      | texture         | {inherited}   | Yes | Defines the texture u, v, w, and h for this component. #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
 | `mirror`       | boolean[3]      | {inherited}   | No | Defines the XYZ mirroring of this component's textures. |
 | `stretch`      | number[3]       | {inherited}   | No | The XYZ stretch factor. The box will be expanded along each axis as determined by this value. |
 | `face`         | facing          | {required}    | No | The direction this plane is facing. Determines its orientation as well is which side of the face points "up". #See [Facing](https://github.com/MineLittlePony/Mson/wiki/Facing-&-Directions) for more details. |
