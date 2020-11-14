@@ -35,7 +35,7 @@ A compound. Serves as the parent to other boxes and compounds. It supports rotat
 | `rotate`     | number_angle[3] | [0, 0, 0]     | Yes | Defines the rotation around the centre, in degrees. |
 | `mirror`       | boolean[3]      | [f, f, f]     | No | Defines the XYZ mirroring of this component's textures. |
 | `visible`      | boolean         | t             | No | Whether this component is visible or not. |
-| `texture`      | texture         | {inherited}   | No | Defines the texture u, v, w, and h for this component. #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
+| `texture`      | texture         | {inherited}   | Yes | Defines the texture u, v, w, and h for this component. #see [Textures](https://github.com/MineLittlePony/Mson/wiki/Textures) for more details. |
 | `name`         | text            | {none}        | No | If given, this component will be made available to the model code at runtime by this name. |
 | `cubes`        | Box[*]          | []            | No | A list of boxes or box-compatible components to display inside this compound.
 | `children`     | Component[*]    | []            | No | A list of other components (typically other `Compound`s to nest inside this component. |
